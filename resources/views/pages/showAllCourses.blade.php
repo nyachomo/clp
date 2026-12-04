@@ -116,7 +116,7 @@
                                             <a href="#"><h4><b class="yellowColor">Ksh:</b> <b class="blueColor">{{$course->course_price ?? 'NA'}}</b></h4></a> 
                                         </div>
                                         <div class="admin" style="padding-top: 10px;">
-                                            <button type="button" data-toggle="modal" data-target="#enrolModal{{$course->id}}" class="btn readMore" style="border-radius: 50px;"><b>Enrol</b></button>
+                                            <!--<button type="button" data-toggle="modal" data-target="#enrolModal{{$course->id}}" class="btn readMore" style="border-radius: 50px;"><b>Enrol</b></button>-->
                                             <!--<a href="{{route('pages.signup',['id'=>$course->id])}}" class="btn readMore" style="border-radius: 50px;padding-left:30px;padding-right:30px;"><b>Enrol</b></a>-->
                                             <a href="{{route('apply')}}" class="btn readMore" style="border-radius: 50px;padding-left:30px;padding-right:30px;"><b>Enrol</b></a>
                                         </div>
