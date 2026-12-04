@@ -60,7 +60,7 @@
                                             <label>Intake</label>
                                             <select class="form-control" name="intake" required>
                                                 <option value="">Select Intake</option>
-                                                <option value="Nov-Dec 2026">Nov-Dec 2026</option>
+                                                <option value="January Intake (2027)">January Intake (2027)</option>
                                             </select>   
                                         </div>
                                     </div>

@@ -593,7 +593,7 @@ $courses=Course::where('course_status','Active')->select('id','course_name')->ge
     <!--WATSUP SECTION-->
 
     <div class="whatsapp-circle">
-        <a href="https://wa.me/+254768919307?text=I'm%20interested%20in%20your%20Courses" target="_blank"> <i class="fab fa-whatsapp"></i></a>
+        <a href="https://wa.me/ +254115665719?text=I'm%20interested%20in%20your%20Courses" target="_blank"> <i class="fab fa-whatsapp"></i></a>
     </div>
 
     <!--END OF WATSUP SECTION-->
@@ -874,7 +874,7 @@ $courses=Course::where('course_status','Active')->select('id','course_name')->ge
                                         <i class="fa fa-phone"></i>
                                     </div>
                                     <div class="cont">
-                                        <p>+254768919307</p>
+                                        <p> +254115665719</p>
                                     </div>
                                 </li>
                                 <li>
