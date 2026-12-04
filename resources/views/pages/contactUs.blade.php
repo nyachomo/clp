@@ -144,7 +144,7 @@
                                                 <i class="fa fa-phone"></i>
                                             </div>
                                             <div class="cont">
-                                                <p style="color:#07294d">0768919307</p>
+                                                <p style="color:#07294d">+254115665719</p>
                                                 <!--<p style="color:#07294d">+1 222 345 342</p>-->
                                             </div>
                                         </div> <!-- singel address -->
